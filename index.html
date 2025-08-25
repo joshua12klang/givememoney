@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DiverseHub - Explore, Learn, Connect</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="logo">
+                    <span class="logo-icon">DH</span>
+                </div>
+                <span class="brand-text">DiverseHub</span>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#blog" class="nav-link" data-section="blog">Blog</a>
+                <a href="#gallery" class="nav-link" data-section="gallery">Gallery</a>
+                <a href="#forum" class="nav-link" data-section="forum">Forum</a>
+                <button class="btn btn-primary">Join Community</button>
+            </div>
+
+            <!-- Mobile menu button -->
+            <div class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <!-- Hero Section -->
+            <div class="hero">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="gradient-text">Explore, Learn, Connect</span>
+                    </h1>
+                    <p class="hero-description">
+                        Welcome to DiverseHub - your gateway to a world of diverse topics, 
+                        engaging discussions, and a vibrant community. From gaming to personal growth, 
+                        we've got something for everyone! 🚀
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary btn-large" onclick="showSection('blog')">
+                         <strong>Start Exploring</strong><i class="fas fa-arrow-right"></i>
+                        </button>
+                        <button class="btn btn-outline btn-large" onclick="showSection('forum')">
+                            <strong>Join Discussions</strong>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Topics Grid -->
+            <div class="topics-section">
+                <h2 class="section-title">Discover Our Topics</h2>
+                <div class="topics-grid" id="topics-grid">
+                    <!-- Topics will be dynamically loaded -->
+                </div>
+            </div>
+
+            <!-- Featured Posts -->
+            <div class="featured-section">
+                <h2 class="section-title">Featured Posts</h2>
+                <div class="featured-grid" id="featured-grid">
+                    <!-- Featured posts will be dynamically loaded -->
+                </div>
+            </div>
+
+            <!-- Community Stats -->
+            <div class="stats-section">
+                <div class="stats-container">
+                    <h2 class="stats-title">Join Our Growing Community</h2>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">25K+</div>
+                            <div class="stat-label">Active Members</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">10K+</div>
+                            <div class="stat-label">Posts Published</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50K+</div>
+                            <div class="stat-label">Comments</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">8</div>
+                            <div class="stat-label">Topic Categories</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="section">
+            <div class="section-header">
+                <h1 class="page-title">
+                    <i class="fas fa-book-open"></i>
+                    Blog
+                </h1>
+                <p class="page-description">
+                    Discover amazing stories, insights, and knowledge from our community
+                </p>
+            </div>
+
+            <div class="blog-tabs">
+                <div class="tabs-container">
+                    <button class="tab-btn active" data-category="all">All</button>
+                    <button class="tab-btn" data-category="gaming">Gaming</button>
+                    <button class="tab-btn" data-category="travel">Travel</button>
+                    <button class="tab-btn" data-category="food">Food</button>
+                    <button class="tab-btn" data-category="tech">Tech</button>
+                    <button class="tab-btn" data-category="personal">Personal</button>
+                    <button class="tab-btn" data-category="creative">Creative</button>
+                    <button class="tab-btn" data-category="education">Education</button>
+                </div>
+            </div>
+
+            <div class="blog-content" id="blog-content">
+                <!-- Blog posts will be dynamically loaded -->
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section">
+            <div class="section-header">
+                <h1 class="page-title">
+                    <i class="fas fa-camera"></i>
+                    Gallery
+                </h1>
+                <p class="page-description">
+                    Visual inspiration from our diverse community
+                </p>
+            </div>
+
+            <div class="gallery-grid" id="gallery-grid">
+                <!-- Gallery images will be dynamically loaded -->
+            </div>
+        </section>
+
+        <!-- Forum Section -->
+        <section id="forum" class="section">
+            <div class="section-header">
+                <h1 class="page-title">
+                    <i class="fas fa-users"></i>
+                    Community Forum
+                </h1>
+                <p class="page-description">
+                    Connect, discuss, and share with fellow enthusiasts
+                </p>
+            </div>
+
+            <div class="forum-layout">
+                <div class="forum-main">
+                    <h2 class="forum-section-title">Recent Discussions</h2>
+                    <div class="forum-discussions" id="forum-discussions">
+                        <!-- Forum discussions will be dynamically loaded -->
+                    </div>
+                </div>
+
+                <div class="forum-sidebar">
+                    <div class="sidebar-card">
+                        <h3 class="sidebar-title">Popular Topics</h3>
+                        <div class="popular-topics" id="popular-topics">
+                            <!-- Popular topics will be dynamically loaded -->
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3 class="sidebar-title">Active Members</h3>
+                        <div class="active-members" id="active-members">
+                            <!-- Active members will be dynamically loaded -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <div class="logo">
+                            <span class="logo-icon">DH</span>
+                        </div>
+                        <span class="brand-text">DiverseHub</span>
+                    </div>
+                    <p class="footer-description">
+                        Your gateway to diverse topics, engaging discussions, and a vibrant community.
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Topics</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Gaming</a></li>
+                        <li><a href="#">Travel</a></li>
+                        <li><a href="#">Food</a></li>
+                        <li><a href="#">Technology</a></li>
+                        <li><a herf="#">And more....</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Community</h3>
+                    <ul class="footer-links">
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#forum">Forum</a></li>
+                        <li><a href="#">Events</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Connect with us </h3>
+                    <ul class="footer-links">
+                        <li><a href="#">.About Us</a></li>
+                        <li><a href="#">.Contact</a></li>
+                        <li><a href="#">.Privacy</a></li>
+                        <li><a href="#">.Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DiverseHub. Made with love❤️ for the community.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
